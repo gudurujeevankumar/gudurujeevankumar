@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 148" width="100%" role="img" aria-label="Engineering workflow from UI design to clean shipping">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      }
+      @keyframes stream {
+        0% { stroke-dashoffset: 48; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes cardGlow {
+        0%, 100% { stroke-opacity: 0.45; }
+        50% { stroke-opacity: 1; }
+      }
+      @keyframes dotPulse {
+        0%, 100% { transform: scale(1); opacity: 0.8; }
+        50% { transform: scale(1.45); opacity: 1; }
+      }
+      .flow-line {
+        stroke-dasharray: 8 8;
+        animation: stream 1.8s linear infinite;
+      }
+      .stage-1 { animation: cardGlow 4s ease-in-out 0s infinite; }
+      .stage-2 { animation: cardGlow 4s ease-in-out 1s infinite; }
+      .stage-3 { animation: cardGlow 4s ease-in-out 2s infinite; }
+      .stage-4 { animation: cardGlow 4s ease-in-out 3s infinite; }
+      .dot-1 { transform-box: fill-box; transform-origin: center; animation: dotPulse 4s ease-in-out 0s infinite; }
+      .dot-2 { transform-box: fill-box; transform-origin: center; animation: dotPulse 4s ease-in-out 1s infinite; }
+      .dot-3 { transform-box: fill-box; transform-origin: center; animation: dotPulse 4s ease-in-out 2s infinite; }
+      .dot-4 { transform-box: fill-box; transform-origin: center; animation: dotPulse 4s ease-in-out 3s infinite; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="896" height="144" rx="14" fill="url(#cardBg)" stroke="#1E293B" stroke-width="2" />
+  <text x="26" y="28" class="mono" font-size="11" font-weight="700" fill="#38BDF8" letter-spacing="1.2">HOW I BUILD &amp; SHIP</text>
+  <text x="874" y="28" text-anchor="end" class="mono" font-size="11" fill="#64748B">CRAFT OVER NOISE</text>
+
+  <!-- Animated connectors -->
+  <line class="flow-line" x1="214" y1="84" x2="246" y2="84" stroke="#38BDF8" stroke-width="2" />
+  <line class="flow-line" x1="434" y1="84" x2="466" y2="84" stroke="#818CF8" stroke-width="2" />
+  <line class="flow-line" x1="654" y1="84" x2="686" y2="84" stroke="#34D399" stroke-width="2" />
+
+  <!-- Stage 1 -->
+  <rect class="stage-1" x="26" y="46" width="188" height="78" rx="10" fill="#111C33" stroke="#38BDF8" stroke-width="1.5" />
+  <circle class="dot-1" cx="44" cy="64" r="4" fill="#38BDF8" />
+  <text x="56" y="68" class="mono" font-size="12" font-weight="700" fill="#F8FAFC">01 · INTERFACE</text>
+  <text x="40" y="90" class="sans" font-size="11.5" fill="#CBD5E1">Figma to responsive UI</text>
+  <text x="40" y="109" class="mono" font-size="10.5" fill="#38BDF8">React · Tailwind · JS</text>
+
+  <!-- Stage 2 -->
+  <rect class="stage-2" x="246" y="46" width="188" height="78" rx="10" fill="#141B34" stroke="#818CF8" stroke-width="1.5" />
+  <circle class="dot-2" cx="264" cy="64" r="4" fill="#818CF8" />
+  <text x="276" y="68" class="mono" font-size="12" font-weight="700" fill="#F8FAFC">02 · API &amp; AUTH</text>
+  <text x="260" y="90" class="sans" font-size="11.5" fill="#CBD5E1">Clean REST &amp; JWT/OTP</text>
+  <text x="260" y="109" class="mono" font-size="10.5" fill="#818CF8">Node · Express · Django</text>
+
+  <!-- Stage 3 -->
+  <rect class="stage-3" x="466" y="46" width="188" height="78" rx="10" fill="#0F2329" stroke="#2DD4BF" stroke-width="1.5" />
+  <circle class="dot-3" cx="484" cy="64" r="4" fill="#2DD4BF" />
+  <text x="496" y="68" class="mono" font-size="12" font-weight="700" fill="#F8FAFC">03 · DATA MODEL</text>
+  <text x="480" y="90" class="sans" font-size="11.5" fill="#CBD5E1">Relational &amp; NoSQL</text>
+  <text x="480" y="109" class="mono" font-size="10.5" fill="#2DD4BF">MongoDB · MySQL · SQLite</text>
+
+  <!-- Stage 4 -->
+  <rect class="stage-4" x="686" y="46" width="188" height="78" rx="10" fill="#102521" stroke="#34D399" stroke-width="1.5" />
+  <circle class="dot-4" cx="704" cy="64" r="4" fill="#34D399" />
+  <text x="716" y="68" class="mono" font-size="12" font-weight="700" fill="#F8FAFC">04 · SHIP &amp; LEAD</text>
+  <text x="700" y="90" class="sans" font-size="11.5" fill="#CBD5E1">Sprints, docs &amp; content</text>
+  <text x="700" y="109" class="mono" font-size="10.5" fill="#34D399">Git · Jira · Bodha Soft</text>
+</svg>
