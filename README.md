@@ -5,48 +5,54 @@
     <strong>Full-Stack Developer (MERN &amp; Django) &bull; Team Lead @ Bodha Soft &bull; Lead Organizer &ndash; Smart India Hackathon (Internal Round)</strong>
   </p>
   <p>
-    Building reliable web systems from Bengaluru, India &mdash; where clean REST APIs, real-world auth, and thoughtful UI meet disciplined shipping.
+    Building reliable web systems from Bengaluru, India &mdash; clean REST APIs, JWT/OTP auth, responsive UI, and disciplined shipping.
   </p>
   <p>
     <img src="https://visitor-badge.laobi.icu/badge?page_id=gudurujeevankumar.gudurujeevankumar" alt="Profile Views" />
     <img src="https://img.shields.io/badge/Stack-MERN_%26_Django-38BDF8?style=flat-square&logo=react&logoColor=38BDF8&labelColor=0F172A" alt="Stack: MERN and Django" />
     <img src="https://img.shields.io/badge/Craft-REST_APIs_%7C_JWT%2FOTP_%7C_UI-0F172A?style=flat-square&labelColor=1E293B&color=38BDF8" alt="Craft: REST APIs, JWT/OTP Auth, Responsive UI" />
-    <img src="https://img.shields.io/badge/Based_In-Bengaluru%2C_India-0F172A?style=flat-square&labelColor=38BDF8&color=0F172A" alt="Based in Bengaluru, India" />
+    <img src="https://img.shields.io/badge/Location-Bengaluru%2C_India-0F172A?style=flat-square&labelColor=38BDF8&color=0F172A" alt="Location: Bengaluru, India" />
   </p>
 </div>
 
-<div align="center">
-  <table>
-    <tr>
-      <td width="58%" valign="top">
+<table width="100%">
+  <tr>
+    <td width="60%" align="left" valign="top">
 <pre><code>{
   "name": "Guduru Jeevan Kumar",
   "handle": "gudurujeevankumar",
   "location": "Bengaluru, India",
   "roles": [
-    "Full-Stack Developer (MERN &amp; Django)",
+    "Full-Stack Dev (MERN &amp; Django)",
     "Team Lead @ Bodha Soft",
-    "Lead Organizer – Smart India Hackathon (Internal Round)"
+    "Lead Organizer – SIH (Internal)"
   ],
-  "engineering": {
-    "frontend": ["HTML5", "CSS3", "Tailwind CSS", "JavaScript", "React", "Figma"],
-    "backend": ["Node.js", "Express.js", "Python", "Django"],
-    "databasesAndTools": ["MongoDB", "MySQL", "Git", "VS Code", "Jira"]
+  "stack": {
+    "frontend": [
+      "HTML5", "CSS3", "Tailwind CSS",
+      "JavaScript", "React", "Figma"
+    ],
+    "backend": [
+      "Node.js", "Express.js",
+      "Python", "Django"
+    ],
+    "dataAndTools": [
+      "MongoDB", "MySQL",
+      "Git", "VS Code", "Jira"
+    ]
   },
-  "principles": [
-    "Clean API contracts &amp; secure JWT/OTP flows",
-    "Responsive interfaces that feel effortless",
-    "Lead with clarity, ship without shortcuts",
-    "Learn in public &amp; share real tech content"
+  "focus": [
+    "REST APIs &amp; JWT/OTP Auth",
+    "Responsive UI &amp; Clean Shipping",
+    "Tech Content Creation"
   ]
 }</code></pre>
-      </td>
-      <td width="42%" align="center" valign="middle">
-        <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExemliZWt6N2lpaXkxZGxzemNrejI3Nm1vMXRubGEwamJveXR3dzc4aSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ZUg7HaQZ0duWyr35EF/giphy.gif" width="320" alt="Animated developer coding illustration" />
-      </td>
-    </tr>
-  </table>
-</div>
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExemliZWt6N2lpaXkxZGxzemNrejI3Nm1vMXRubGEwamJveXR3dzc4aSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ZUg7HaQZ0duWyr35EF/giphy.gif" width="270" alt="Animated developer coding illustration" />
+    </td>
+  </tr>
+</table>
 
 <details open>
   <summary><strong>Quick Snapshot &mdash; Why I Build, Lead &amp; Share</strong></summary>
