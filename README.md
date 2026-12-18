@@ -17,10 +17,10 @@
 
 <table width="100%">
   <tr>
-    <td width="60%" align="center" valign="middle">
+    <td width="100%" align="center" valign="middle">
       <img src="./assets/profile-code.svg" width="100%" alt="VS Code syntax-highlighted profile.json" />
     </td>
-    <td width="40%" align="center" valign="middle">
+    <td width="100%" align="center" valign="middle">
       <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExemliZWt6N2lpaXkxZGxzemNrejI3Nm1vMXRubGEwamJveXR3dzc4aSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ZUg7HaQZ0duWyr35EF/giphy.gif" width="275" alt="Animated developer coding illustration" />
       <p><sub><strong>MERN &bull; Django &bull; Clean Shipping</strong></sub></p>
     </td>
