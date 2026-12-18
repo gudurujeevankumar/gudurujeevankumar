@@ -8,24 +8,18 @@
     Building reliable web systems from Bengaluru, India &mdash; clean REST APIs, JWT/OTP auth, responsive UI, and disciplined shipping.
   </p>
   <p>
-    <img src="https://visitor-badge.laobi.icu/badge?page_id=gudurujeevankumar.gudurujeevankumar&left_text=Views&left_color=%230F172A&right_color=%230284C7" height="20" alt="Profile Views" />&nbsp;
-    <img src="https://img.shields.io/badge/Stack-MERN_%26_Django-0284C7?style=flat-square&logo=react&logoColor=38BDF8&labelColor=0F172A" height="20" alt="Stack: MERN and Django" />&nbsp;
-    <img src="https://img.shields.io/badge/Focus-REST_%7C_JWT%2FOTP_%7C_UI-0284C7?style=flat-square&labelColor=0F172A" height="20" alt="Focus: REST APIs, JWT/OTP Auth, Responsive UI" />&nbsp;
+    <img src="https://visitor-badge.laobi.icu/badge?page_id=gudurujeevankumar.gudurujeevankumar&left_text=Views&left_color=%230F172A&right_color=%230284C7" height="20" alt="Profile Views" />
+    <img src="https://img.shields.io/badge/Stack-MERN_%26_Django-0284C7?style=flat-square&logo=react&logoColor=38BDF8&labelColor=0F172A" height="20" alt="Stack: MERN and Django" />
+    <img src="https://img.shields.io/badge/Focus-REST_%7C_JWT%2FOTP_%7C_UI-0284C7?style=flat-square&labelColor=0F172A" height="20" alt="Focus: REST APIs, JWT/OTP Auth, Responsive UI" />
     <img src="https://img.shields.io/badge/Bengaluru-India-1E293B?style=flat-square&labelColor=0F172A" height="20" alt="Location: Bengaluru, India" />
   </p>
 </div>
 
-<table width="100%">
-  <tr>
-    <td width="100%" align="center" valign="middle">
-      <img src="./assets/profile-code.svg" width="100%" alt="VS Code syntax-highlighted profile.json" />
-    </td>
-    <td width="100%" align="center" valign="middle">
-      <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExemliZWt6N2lpaXkxZGxzemNrejI3Nm1vMXRubGEwamJveXR3dzc4aSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ZUg7HaQZ0duWyr35EF/giphy.gif" width="275" alt="Animated developer coding illustration" />
-      <p><sub><strong>MERN &bull; Django &bull; Clean Shipping</strong></sub></p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/profile-code.svg" width="60%" align="middle" alt="VS Code syntax-highlighted profile.json" />
+  &nbsp;
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExemliZWt6N2lpaXkxZGxzemNrejI3Nm1vMXRubGEwamJveXR3dzc4aSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ZUg7HaQZ0duWyr35EF/giphy.gif" width="37%" align="middle" alt="Animated developer coding illustration" />
+</p>
 
 <details open>
   <summary><strong>Quick Snapshot &mdash; Why I Build, Lead &amp; Share</strong></summary>
@@ -49,10 +43,36 @@
 
 ## Toolkit by Layer
 
-| Frontend & UI | MERN & Backend | Databases & Workflow |
-| :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=html" width="36" height="36" alt="HTML5" title="HTML5" /> <img src="https://skillicons.dev/icons?i=css" width="36" height="36" alt="CSS3" title="CSS3" /> <img src="https://skillicons.dev/icons?i=tailwind" width="36" height="36" alt="Tailwind CSS" title="Tailwind CSS" /> <img src="https://skillicons.dev/icons?i=js" width="36" height="36" alt="JavaScript" title="JavaScript" /> <img src="https://skillicons.dev/icons?i=react" width="36" height="36" alt="React" title="React" /> <img src="https://skillicons.dev/icons?i=figma" width="36" height="36" alt="Figma" title="Figma" /> | <img src="https://skillicons.dev/icons?i=nodejs" width="36" height="36" alt="Node.js" title="Node.js" /> <img src="https://skillicons.dev/icons?i=express" width="36" height="36" alt="Express.js" title="Express.js" /> <img src="https://skillicons.dev/icons?i=python" width="36" height="36" alt="Python" title="Python" /> <img src="https://skillicons.dev/icons?i=django" width="36" height="36" alt="Django" title="Django" /> | <img src="https://skillicons.dev/icons?i=mongodb" width="36" height="36" alt="MongoDB" title="MongoDB" /> <img src="https://skillicons.dev/icons?i=mysql" width="36" height="36" alt="MySQL" title="MySQL" /> <img src="https://skillicons.dev/icons?i=git" width="36" height="36" alt="Git" title="Git" /> <img src="https://skillicons.dev/icons?i=vscode" width="36" height="36" alt="VS Code" title="VS Code" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="36" height="36" alt="Jira" title="Jira" /> |
-| HTML5 &bull; CSS3 &bull; Tailwind CSS<br />JavaScript &bull; React &bull; Figma | Node.js &bull; Express.js<br />Python &bull; Django | MongoDB &bull; MySQL<br />Git &bull; VS Code &bull; Jira |
+<table width="100%">
+  <tr>
+    <th width="34%" align="center">Frontend &amp; UI</th>
+    <th width="33%" align="center">MERN &amp; Backend</th>
+    <th width="33%" align="center">Databases &amp; Workflow</th>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <br />
+      <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,react,figma" height="44" alt="Frontend &amp; UI stack" />
+      <br /><br />
+      <sub>HTML5 &bull; CSS3 &bull; Tailwind CSS<br />JavaScript &bull; React &bull; Figma</sub>
+      <br /><br />
+    </td>
+    <td align="center" valign="middle">
+      <br />
+      <img src="https://skillicons.dev/icons?i=nodejs,express,python,django" height="44" alt="MERN &amp; Backend stack" />
+      <br /><br />
+      <sub>Node.js &bull; Express.js<br />Python &bull; Django</sub>
+      <br /><br />
+    </td>
+    <td align="center" valign="middle">
+      <br />
+      <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,vscode" height="44" alt="Databases &amp; Workflow" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" height="44" alt="Jira" title="Jira" />
+      <br /><br />
+      <sub>MongoDB &bull; MySQL<br />Git &bull; VS Code &bull; Jira</sub>
+      <br /><br />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -68,28 +88,21 @@
 
 ## GitHub Metrics
 
-<div align="center">
-  <p>
-    <a href="https://github.com/gudurujeevankumar" rel="noreferrer">
-      <img src="https://github-readme-stats.vercel.app/api?username=gudurujeevankumar&show_icons=true&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" width="49%" alt="Guduru Jeevan Kumar GitHub Stats" />
-    </a>
-    <a href="https://github.com/gudurujeevankumar" rel="noreferrer">
-      <img src="https://streak-stats.demolab.com?user=gudurujeevankumar&hide_border=true&background=0F172A&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakNum=E2E8F0&currStreakLabel=38BDF8&sideNums=E2E8F0&sideLabels=E2E8F0&dates=E2E8F0" width="49%" alt="Guduru Jeevan Kumar GitHub Streak Stats" />
-    </a>
-  </p>
-  <p>
-    <a href="https://github.com/gudurujeevankumar" rel="noreferrer">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gudurujeevankumar&layout=compact&card_width=495&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" width="495" alt="Guduru Jeevan Kumar Top Languages" />
-    </a>
-  </p>
-</div>
+<p align="center">
+  <a href="https://github.com/gudurujeevankumar" rel="noreferrer"><img src="https://github-readme-stats.vercel.app/api?username=gudurujeevankumar&show_icons=true&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" width="49%" alt="Guduru Jeevan Kumar GitHub Stats" /></a>
+  <a href="https://github.com/gudurujeevankumar" rel="noreferrer"><img src="https://streak-stats.demolab.com?user=gudurujeevankumar&hide_border=true&background=0F172A&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakNum=E2E8F0&currStreakLabel=38BDF8&sideNums=E2E8F0&sideLabels=E2E8F0&dates=E2E8F0" width="49%" alt="Guduru Jeevan Kumar GitHub Streak Stats" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gudurujeevankumar" rel="noreferrer"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gudurujeevankumar&layout=compact&card_width=495&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" width="495" alt="Guduru Jeevan Kumar Top Languages" /></a>
+</p>
 
 <!--
 Optional Contribution Snake (Platane/snk):
 Setup note: If `.github/workflows/snake.yml` is not yet active in `gudurujeevankumar/gudurujeevankumar`, add `.github/workflows/snake.yml` using `Platane/snk/svg-only@v3` to generate `dist/github-contribution-grid-snake-dark.svg?palette=github-dark` on the `output` branch, run the workflow once from the Actions tab, and then uncomment the block below.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/gudurujeevankumar/gudurujeevankumar/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Grid Snake" />
+  <img src="https://raw.githubusercontent.com/gudurujeevankumar/gudurujeevankumar/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Grid Snake" />
 </div>
 -->
 
@@ -102,17 +115,9 @@ Setup note: If `.github/workflows/snake.yml` is not yet active in `gudurujeevank
     <em>Always open to meaningful engineering conversations, full-stack builds, and tech community collaborations.</em>
   </p>
   <p>
-    <a href="https://www.linkedin.com/in/gudurujeevankumar/" target="_blank" rel="noreferrer">
-      <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" height="28" alt="LinkedIn" />
-    </a>&nbsp;
-    <a href="https://www.youtube.com/@JeevanKumarGuduru" target="_blank" rel="noreferrer">
-      <img src="https://img.shields.io/badge/YouTube-0F172A?style=for-the-badge&logo=youtube&logoColor=38BDF8" height="28" alt="YouTube" />
-    </a>&nbsp;
-    <a href="mailto:jeevankumarguduru3@gmail.com">
-      <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" height="28" alt="Email" />
-    </a>&nbsp;
-    <a href="https://www.instagram.com/jeevankumarguduru_official/" target="_blank" rel="noreferrer">
-      <img src="https://img.shields.io/badge/Instagram-0F172A?style=for-the-badge&logo=instagram&logoColor=38BDF8" height="28" alt="Instagram" />
-    </a>
+    <a href="https://www.linkedin.com/in/gudurujeevankumar/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" height="28" alt="LinkedIn" /></a>
+    <a href="https://www.youtube.com/@JeevanKumarGuduru" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/YouTube-0F172A?style=for-the-badge&logo=youtube&logoColor=38BDF8" height="28" alt="YouTube" /></a>
+    <a href="mailto:jeevankumarguduru3@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" height="28" alt="Email" /></a>
+    <a href="https://www.instagram.com/jeevankumarguduru_official/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Instagram-0F172A?style=for-the-badge&logo=instagram&logoColor=38BDF8" height="28" alt="Instagram" /></a>
   </p>
 </div>
