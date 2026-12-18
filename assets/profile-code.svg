@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 386" width="100%" role="img" aria-label="VS Code syntax-highlighted profile.json">
+  <defs>
+    <style>
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      }
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes lineGlow {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 0.65; }
+      }
+      .cursor {
+        animation: cursorBlink 1.05s infinite;
+      }
+      .active-line {
+        animation: lineGlow 3s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- VS Code Window Shell -->
+  <rect x="1" y="1" width="538" height="384" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="2" />
+  <path d="M 2 13 Q 2 2 13 2 L 527 2 Q 538 2 538 13 L 538 36 L 2 36 Z" fill="#0B1120" />
+  <line x1="2" y1="36" x2="538" y2="36" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Window Traffic Lights -->
+  <circle cx="20" cy="19" r="5" fill="#FF5F56" />
+  <circle cx="36" cy="19" r="5" fill="#FFBD2E" />
+  <circle cx="52" cy="19" r="5" fill="#27C93F" />
+
+  <!-- Active Tab: profile.json -->
+  <path d="M 74 36 L 74 10 Q 74 6 78 6 L 204 6 Q 208 6 208 10 L 208 36 Z" fill="#0F172A" />
+  <rect x="74" y="6" width="134" height="2" fill="#38BDF8" />
+  <text x="86" y="25" class="mono" font-size="11" font-weight="700" fill="#FACC15">{}</text>
+  <text x="106" y="25" class="sans" font-size="11.5" font-weight="600" fill="#E2E8F0">profile.json</text>
+  <text x="522" y="24" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">JSON · UTF-8</text>
+
+  <!-- Editor Gutter -->
+  <line x1="44" y1="36" x2="44" y2="384" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Active Line Highlight -->
+  <rect class="active-line" x="45" y="348" width="492" height="18" fill="#1E293B" />
+
+  <!-- Line Numbers -->
+  <g class="mono" font-size="11" fill="#475569" text-anchor="end">
+    <text x="35" y="56">1</text>
+    <text x="35" y="73">2</text>
+    <text x="35" y="90">3</text>
+    <text x="35" y="107">4</text>
+    <text x="35" y="124">5</text>
+    <text x="35" y="141">6</text>
+    <text x="35" y="158">7</text>
+    <text x="35" y="175">8</text>
+    <text x="35" y="192">9</text>
+    <text x="35" y="209">10</text>
+    <text x="35" y="226">11</text>
+    <text x="35" y="243">12</text>
+    <text x="35" y="260">13</text>
+    <text x="35" y="277">14</text>
+    <text x="35" y="294">15</text>
+    <text x="35" y="311">16</text>
+    <text x="35" y="328">17</text>
+    <text x="35" y="345">18</text>
+    <text x="35" y="362">19</text>
+  </g>
+
+  <!-- VS Code Dark+ Syntax-Highlighted JSON -->
+  <g class="mono" font-size="12" xml:space="preserve">
+    <text x="56" y="56" fill="#6A9955">// Bengaluru, India — Building &amp; Shipping</text>
+
+    <text x="56" y="73" fill="#FACC15">{</text>
+
+    <text x="56" y="90"><tspan fill="#9CDCFE">  "name"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#CE9178">"Guduru Jeevan Kumar"</tspan><tspan fill="#E2E8F0">,</tspan></text>
+
+    <text x="56" y="107"><tspan fill="#9CDCFE">  "handle"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#CE9178">"gudurujeevankumar"</tspan><tspan fill="#E2E8F0">,</tspan></text>
+
+    <text x="56" y="124"><tspan fill="#9CDCFE">  "roles"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#C084FC">[</tspan></text>
+
+    <text x="56" y="141"><tspan fill="#CE9178">    "Full-Stack Dev (MERN &amp; Django)"</tspan><tspan fill="#E2E8F0">,</tspan></text>
+
+    <text x="56" y="158"><tspan fill="#CE9178">    "Team Lead @ Bodha Soft"</tspan><tspan fill="#E2E8F0">,</tspan></text>
+
+    <text x="56" y="175"><tspan fill="#CE9178">    "Lead Organizer – SIH Internal"</tspan></text>
+
+    <text x="56" y="192"><tspan fill="#C084FC">  ]</tspan><tspan fill="#E2E8F0">,</tspan></text>
+
+    <text x="56" y="209"><tspan fill="#9CDCFE">  "stack"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#38BDF8">{</tspan></text>
+
+    <text x="56" y="226"><tspan fill="#9CDCFE">    "frontend"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#C084FC">[</tspan><tspan fill="#CE9178">"HTML5"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"CSS3"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"Tailwind"</tspan><tspan fill="#E2E8F0">,</tspan></text>
+
+    <text x="56" y="243"><tspan fill="#CE9178">                 "JavaScript"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"React"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"Figma"</tspan><tspan fill="#C084FC">]</tspan><tspan fill="#E2E8F0">,</tspan></text>
+
+    <text x="56" y="260"><tspan fill="#9CDCFE">    "backend"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#C084FC">[</tspan><tspan fill="#CE9178">"Node.js"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"Express.js"</tspan><tspan fill="#E2E8F0">,</tspan></text>
+
+    <text x="56" y="277"><tspan fill="#CE9178">                "Python"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"Django"</tspan><tspan fill="#C084FC">]</tspan><tspan fill="#E2E8F0">,</tspan></text>
+
+    <text x="56" y="294"><tspan fill="#9CDCFE">    "data"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#C084FC">[</tspan><tspan fill="#CE9178">"MongoDB"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"MySQL"</tspan><tspan fill="#E2E8F0">,</tspan></text>
+
+    <text x="56" y="311"><tspan fill="#CE9178">             "Git"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"VS Code"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"Jira"</tspan><tspan fill="#C084FC">]</tspan></text>
+
+    <text x="56" y="328"><tspan fill="#38BDF8">  }</tspan><tspan fill="#E2E8F0">,</tspan></text>
+
+    <text x="56" y="345"><tspan fill="#9CDCFE">  "focus"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#C084FC">[</tspan><tspan fill="#CE9178">"REST APIs"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"JWT/OTP"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"Clean UI"</tspan><tspan fill="#C084FC">]</tspan></text>
+
+    <text x="56" y="362" fill="#FACC15">}</text>
+  </g>
+
+  <!-- Animated VS Code Cursor -->
+  <rect class="cursor" x="66" y="350" width="2" height="14" fill="#38BDF8" />
+</svg>
