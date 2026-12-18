@@ -44,6 +44,11 @@
   <!-- Editor Gutter -->
   <line x1="44" y1="36" x2="44" y2="384" stroke="#1E293B" stroke-width="1" />
 
+  <!-- Indent Guides -->
+  <line x1="70" y1="78" x2="70" y2="348" stroke="#1E293B" stroke-width="1" stroke-dasharray="2 3" />
+  <line x1="84" y1="130" x2="84" y2="180" stroke="#1E293B" stroke-width="1" stroke-dasharray="2 3" />
+  <line x1="84" y1="214" x2="84" y2="316" stroke="#1E293B" stroke-width="1" stroke-dasharray="2 3" />
+
   <!-- Active Line Highlight -->
   <rect class="active-line" x="45" y="348" width="492" height="18" fill="#1E293B" />
 
@@ -70,47 +75,47 @@
     <text x="35" y="362">19</text>
   </g>
 
-  <!-- VS Code Dark+ Syntax-Highlighted JSON -->
-  <g class="mono" font-size="12" xml:space="preserve">
+  <!-- VS Code Dark+ Syntax-Highlighted JSON (explicit x coordinates for reliable indentation) -->
+  <g class="mono" font-size="12">
     <text x="56" y="56" fill="#6A9955">// Bengaluru, India — Building &amp; Shipping</text>
 
     <text x="56" y="73" fill="#FACC15">{</text>
 
-    <text x="56" y="90"><tspan fill="#9CDCFE">  "name"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#CE9178">"Guduru Jeevan Kumar"</tspan><tspan fill="#E2E8F0">,</tspan></text>
+    <text x="70" y="90"><tspan fill="#9CDCFE">"name"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#CE9178">"Guduru Jeevan Kumar"</tspan><tspan fill="#E2E8F0">,</tspan></text>
 
-    <text x="56" y="107"><tspan fill="#9CDCFE">  "handle"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#CE9178">"gudurujeevankumar"</tspan><tspan fill="#E2E8F0">,</tspan></text>
+    <text x="70" y="107"><tspan fill="#9CDCFE">"handle"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#CE9178">"gudurujeevankumar"</tspan><tspan fill="#E2E8F0">,</tspan></text>
 
-    <text x="56" y="124"><tspan fill="#9CDCFE">  "roles"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#C084FC">[</tspan></text>
+    <text x="70" y="124"><tspan fill="#9CDCFE">"roles"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#C084FC">[</tspan></text>
 
-    <text x="56" y="141"><tspan fill="#CE9178">    "Full-Stack Dev (MERN &amp; Django)"</tspan><tspan fill="#E2E8F0">,</tspan></text>
+    <text x="84" y="141"><tspan fill="#CE9178">"Full-Stack Dev (MERN &amp; Django)"</tspan><tspan fill="#E2E8F0">,</tspan></text>
 
-    <text x="56" y="158"><tspan fill="#CE9178">    "Team Lead @ Bodha Soft"</tspan><tspan fill="#E2E8F0">,</tspan></text>
+    <text x="84" y="158"><tspan fill="#CE9178">"Team Lead @ Bodha Soft"</tspan><tspan fill="#E2E8F0">,</tspan></text>
 
-    <text x="56" y="175"><tspan fill="#CE9178">    "Lead Organizer – SIH Internal"</tspan></text>
+    <text x="84" y="175"><tspan fill="#CE9178">"Lead Organizer – SIH Internal"</tspan></text>
 
-    <text x="56" y="192"><tspan fill="#C084FC">  ]</tspan><tspan fill="#E2E8F0">,</tspan></text>
+    <text x="70" y="192"><tspan fill="#C084FC">]</tspan><tspan fill="#E2E8F0">,</tspan></text>
 
-    <text x="56" y="209"><tspan fill="#9CDCFE">  "stack"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#38BDF8">{</tspan></text>
+    <text x="70" y="209"><tspan fill="#9CDCFE">"stack"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#38BDF8">{</tspan></text>
 
-    <text x="56" y="226"><tspan fill="#9CDCFE">    "frontend"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#C084FC">[</tspan><tspan fill="#CE9178">"HTML5"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"CSS3"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"Tailwind"</tspan><tspan fill="#E2E8F0">,</tspan></text>
+    <text x="84" y="226"><tspan fill="#9CDCFE">"frontend"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#C084FC">[</tspan><tspan fill="#CE9178">"HTML5"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"CSS3"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"Tailwind"</tspan><tspan fill="#E2E8F0">,</tspan></text>
 
-    <text x="56" y="243"><tspan fill="#CE9178">                 "JavaScript"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"React"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"Figma"</tspan><tspan fill="#C084FC">]</tspan><tspan fill="#E2E8F0">,</tspan></text>
+    <text x="178" y="243"><tspan fill="#CE9178">"JavaScript"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"React"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"Figma"</tspan><tspan fill="#C084FC">]</tspan><tspan fill="#E2E8F0">,</tspan></text>
 
-    <text x="56" y="260"><tspan fill="#9CDCFE">    "backend"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#C084FC">[</tspan><tspan fill="#CE9178">"Node.js"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"Express.js"</tspan><tspan fill="#E2E8F0">,</tspan></text>
+    <text x="84" y="260"><tspan fill="#9CDCFE">"backend"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#C084FC">[</tspan><tspan fill="#CE9178">"Node.js"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"Express.js"</tspan><tspan fill="#E2E8F0">,</tspan></text>
 
-    <text x="56" y="277"><tspan fill="#CE9178">                "Python"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"Django"</tspan><tspan fill="#C084FC">]</tspan><tspan fill="#E2E8F0">,</tspan></text>
+    <text x="171" y="277"><tspan fill="#CE9178">"Python"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"Django"</tspan><tspan fill="#C084FC">]</tspan><tspan fill="#E2E8F0">,</tspan></text>
 
-    <text x="56" y="294"><tspan fill="#9CDCFE">    "data"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#C084FC">[</tspan><tspan fill="#CE9178">"MongoDB"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"MySQL"</tspan><tspan fill="#E2E8F0">,</tspan></text>
+    <text x="84" y="294"><tspan fill="#9CDCFE">"data"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#C084FC">[</tspan><tspan fill="#CE9178">"MongoDB"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"MySQL"</tspan><tspan fill="#E2E8F0">,</tspan></text>
 
-    <text x="56" y="311"><tspan fill="#CE9178">             "Git"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"VS Code"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"Jira"</tspan><tspan fill="#C084FC">]</tspan></text>
+    <text x="149" y="311"><tspan fill="#CE9178">"Git"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"VS Code"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"Jira"</tspan><tspan fill="#C084FC">]</tspan></text>
 
-    <text x="56" y="328"><tspan fill="#38BDF8">  }</tspan><tspan fill="#E2E8F0">,</tspan></text>
+    <text x="70" y="328"><tspan fill="#38BDF8">}</tspan><tspan fill="#E2E8F0">,</tspan></text>
 
-    <text x="56" y="345"><tspan fill="#9CDCFE">  "focus"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#C084FC">[</tspan><tspan fill="#CE9178">"REST APIs"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"JWT/OTP"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"Clean UI"</tspan><tspan fill="#C084FC">]</tspan></text>
+    <text x="70" y="345"><tspan fill="#9CDCFE">"focus"</tspan><tspan fill="#E2E8F0">: </tspan><tspan fill="#C084FC">[</tspan><tspan fill="#CE9178">"REST APIs"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"JWT/OTP"</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#CE9178">"Clean UI"</tspan><tspan fill="#C084FC">]</tspan></text>
 
     <text x="56" y="362" fill="#FACC15">}</text>
   </g>
 
   <!-- Animated VS Code Cursor -->
-  <rect class="cursor" x="66" y="350" width="2" height="14" fill="#38BDF8" />
+  <rect class="cursor" x="65" y="350" width="2" height="14" fill="#38BDF8" />
 </svg>
