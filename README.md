@@ -1,55 +1,41 @@
-<img align="right" width="152" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExemliZWt6N2lpaXkxZGxzemNrejI3Nm1vMXRubGEwamJveXR3dzc4aSZlcD12MV9pbnRlcm5hbF9pZl9naWZfYnlfaWQmY3Q9Zw/ZUg7HaQZ0duWyr35EF/giphy.gif" alt="Developer coding animation" />
-
-# Guduru Jeevan Kumar
-
-**Aspiring Full-Stack Developer** &middot; MERN Stack &middot; Bengaluru, India
-
-Building web apps with React, Node.js, Express, and MongoDB &mdash; B.Tech CSE, CREC (`2022–2026`, `8.53 CGPA`).
-
-<p>
-  <a href="https://gudurujeevankumarportfolio.netlify.app/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Portfolio-2B2523?style=flat-square&logo=netlify&logoColor=C2785C" height="24" alt="Portfolio" /></a>
-  <a href="https://github.com/gudurujeevankumar" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/GitHub-2B2523?style=flat-square&logo=github&logoColor=EAE4DC" height="24" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/gudurujeevankumar/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-C2785C?style=flat-square&logo=linkedin&logoColor=EAE4DC" height="24" alt="LinkedIn" /></a>
-  <a href="mailto:jeevankumarguduru3@gmail.com"><img src="https://img.shields.io/badge/Email-2B2523?style=flat-square&logo=gmail&logoColor=C2785C" height="24" alt="Email" /></a>
-</p>
-
-<br clear="right" />
+<div align="center">
+  <h1>Guduru Jeevan Kumar</h1>
+  <p><strong>Aspiring Web Developer</strong> &middot; Full-Stack Development &middot; MERN Stack &middot; Bengaluru, India</p>
+  <p>Focused on building responsive web interfaces, connecting frontend and backend functionality, and developing practical full-stack applications across the React and MERN ecosystem.</p>
+  <p>
+    <a href="https://gudurujeevankumarportfolio.netlify.app/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Portfolio-161B22?style=flat-square&logo=netlify&logoColor=58A6FF" height="24" alt="Portfolio" /></a>
+    <a href="https://github.com/gudurujeevankumar" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=E6EDF3" height="24" alt="GitHub" /></a>
+    <a href="https://www.linkedin.com/in/gudurujeevankumar/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-1F6FEB?style=flat-square&logo=linkedin&logoColor=FFFFFF" height="24" alt="LinkedIn" /></a>
+    <a href="mailto:jeevankumarguduru3@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=58A6FF" height="24" alt="Email" /></a>
+  </p>
+</div>
 
 ---
 
-## Tech Stack
+## Technical Skills
 
 <table width="100%">
   <tr>
-    <th width="186" align="center">Frontend</th>
-    <th width="152" align="center">Backend</th>
-    <th width="144" align="center">Database</th>
-    <th width="126" align="center">Programming</th>
-    <th width="238" align="center">Tools</th>
+    <th width="195" align="center">Frontend</th>
+    <th width="165" align="center">Backend</th>
+    <th width="145" align="center">Programming</th>
+    <th width="341" align="center">Tools &amp; Deployment</th>
   </tr>
   <tr>
-    <td width="186" align="center" valign="middle">
-      <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind&perline=3" height="72" alt="HTML, CSS, JavaScript, React, Bootstrap, Tailwind CSS" title="HTML, CSS, JavaScript, React, Bootstrap, Tailwind CSS" />
+    <td width="195" align="center" valign="middle">
+      <img src="https://skillicons.dev/icons?i=react" width="30" height="30" alt="React.js" title="React.js" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=tailwind" width="30" height="30" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=bootstrap" width="30" height="30" alt="Bootstrap" title="Bootstrap" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/gsap/88CE02" width="30" height="30" alt="GSAP" title="GSAP" />
     </td>
-    <td width="152" align="center" valign="middle">
-      <img src="https://skillicons.dev/icons?i=nodejs,express,django,flask&perline=2" height="72" alt="Node.js, Express.js, Django, Flask" title="Node.js, Express.js, Django, Flask" />
+    <td width="165" align="center" valign="middle">
+      <img src="https://skillicons.dev/icons?i=nodejs" width="30" height="30" alt="Node.js" title="Node.js" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=express" width="30" height="30" alt="Express.js" title="Express.js" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=django" width="30" height="30" alt="Django" title="Django" />
     </td>
-    <td width="144" align="center" valign="middle">
-      <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite&perline=2" height="72" alt="MongoDB, MySQL, SQLite" title="MongoDB, MySQL, SQLite" />
+    <td width="145" align="center" valign="middle">
+      <img src="https://skillicons.dev/icons?i=js" width="30" height="30" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=python" width="30" height="30" alt="Python" title="Python" />
     </td>
-    <td width="126" align="center" valign="middle">
-      <img src="https://skillicons.dev/icons?i=js,python&perline=1" height="72" alt="JavaScript, Python" title="JavaScript, Python" />
-    </td>
-    <td width="238" align="center" valign="middle">
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" height="33" alt="Git, GitHub, VS Code, Postman" title="Git, GitHub, VS Code, Postman" /><br />
-      <img src="https://skillicons.dev/icons?i=figma,vercel,netlify" height="33" alt="Figma, Vercel, Netlify" title="Figma, Vercel, Netlify" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" width="33" height="33" alt="Jira" title="Jira" />
-      <img src="https://cdn.simpleicons.org/render/EAE4DC" width="33" height="33" alt="Render" title="Render" />
+    <td width="341" align="center" valign="middle">
+      <img src="https://skillicons.dev/icons?i=figma" width="30" height="30" alt="Figma" title="Figma" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=git" width="30" height="30" alt="Git" title="Git" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=github" width="30" height="30" alt="GitHub" title="GitHub" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=postman" width="30" height="30" alt="Postman" title="Postman" />&nbsp;&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" width="30" height="30" alt="Jira" title="Jira" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=netlify" width="30" height="30" alt="Netlify" title="Netlify" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=vercel" width="30" height="30" alt="Vercel" title="Vercel" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/render/E6EDF3" width="30" height="30" alt="Render" title="Render" />
     </td>
   </tr>
 </table>
-
-<sub><strong>Primary Direction:</strong> MERN Stack &nbsp;&middot;&nbsp; <strong>Project Background:</strong> Python, Django, Flask, SQL</sub>
 
 ---
 
@@ -59,9 +45,14 @@ Building web apps with React, Node.js, Express, and MongoDB &mdash; B.Tech CSE, 
   <tr>
     <td width="50%" align="left" valign="top">
       <h3>TimePass</h3>
-      <p>MERN social &amp; post app with JWT auth and <code>bcrypt</code>.</p>
+      <p>MERN social &amp; post application with JWT authentication and <code>bcrypt</code>.</p>
       <p>
-        <img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express,mongodb" height="24" alt="React, Vite, Tailwind CSS, Node.js, Express, MongoDB" title="React, Vite, Tailwind CSS, Node.js, Express, MongoDB" />
+        <img src="https://skillicons.dev/icons?i=react" width="24" height="24" alt="React" title="React" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=vite" width="24" height="24" alt="Vite" title="Vite" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=tailwind" width="24" height="24" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=nodejs" width="24" height="24" alt="Node.js" title="Node.js" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=express" width="24" height="24" alt="Express" title="Express" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=mongodb" width="24" height="24" alt="MongoDB" title="MongoDB" />
       </p>
       <p>
         <a href="https://github.com/gudurujeevankumar/Mern-Training/tree/main/Node%20Js/Fullstack-app" target="_blank" rel="noreferrer"><strong>Frontend &rarr;</strong></a> &middot;
@@ -70,9 +61,14 @@ Building web apps with React, Node.js, Express, and MongoDB &mdash; B.Tech CSE, 
     </td>
     <td width="50%" align="left" valign="top">
       <h3>VidVault</h3>
-      <p>Django video streaming platform with uploads and playback.</p>
+      <p>Django video streaming platform with user accounts, uploads, and playback.</p>
       <p>
-        <img src="https://skillicons.dev/icons?i=python,django,sqlite,html,css,js" height="24" alt="Python, Django, SQLite, HTML, CSS, JavaScript" title="Python, Django, SQLite, HTML, CSS, JavaScript" />
+        <img src="https://skillicons.dev/icons?i=python" width="24" height="24" alt="Python" title="Python" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=django" width="24" height="24" alt="Django" title="Django" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=sqlite" width="24" height="24" alt="SQLite" title="SQLite" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=html" width="24" height="24" alt="HTML" title="HTML" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=css" width="24" height="24" alt="CSS" title="CSS" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=js" width="24" height="24" alt="JavaScript" title="JavaScript" />
       </p>
       <p>
         <a href="https://github.com/gudurujeevankumar/Video_Streaming_Platform" target="_blank" rel="noreferrer"><strong>Repository &rarr;</strong></a>
@@ -82,10 +78,11 @@ Building web apps with React, Node.js, Express, and MongoDB &mdash; B.Tech CSE, 
   <tr>
     <td width="50%" align="left" valign="top">
       <h3>ECU Analytics</h3>
-      <p>ML fuel prediction &amp; driving classification &middot; <strong>Team Lead</strong></p>
+      <p>ML fuel consumption prediction &amp; driving classification &middot; <strong>Team Lead</strong></p>
       <p>
-        <img src="https://skillicons.dev/icons?i=python,flask,mysql" height="24" alt="Python, Flask, MySQL" title="Python, Flask, MySQL" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/chartjs/chartjs-original.svg" width="24" height="24" alt="Chart.js" title="Chart.js" />
+        <img src="https://skillicons.dev/icons?i=python" width="24" height="24" alt="Python" title="Python" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=mysql" width="24" height="24" alt="MySQL" title="MySQL" />&nbsp;&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/chartjs/chartjs-original.svg" width="24" height="24" alt="Chart.js" title="Chart.js" />&nbsp;&nbsp;
         <sub><code>XGBoost</code></sub>
       </p>
       <p>
@@ -95,9 +92,12 @@ Building web apps with React, Node.js, Express, and MongoDB &mdash; B.Tech CSE, 
     </td>
     <td width="50%" align="left" valign="top">
       <h3>AP EAPCET Predictor</h3>
-      <p>Rank &amp; category predictor across 270+ colleges.</p>
+      <p>College rank &amp; category predictor covering 270+ engineering colleges.</p>
       <p>
-        <img src="https://skillicons.dev/icons?i=react,js,css,bootstrap" height="24" alt="React, JavaScript, CSS, Bootstrap" title="React, JavaScript, CSS, Bootstrap" />
+        <img src="https://skillicons.dev/icons?i=react" width="24" height="24" alt="React" title="React" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=js" width="24" height="24" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=css" width="24" height="24" alt="CSS" title="CSS" />&nbsp;&nbsp;
+        <img src="https://skillicons.dev/icons?i=bootstrap" width="24" height="24" alt="Bootstrap" title="Bootstrap" />
       </p>
       <p>
         <a href="https://github.com/gudurujeevankumar/ap-eamcet-college-predictor" target="_blank" rel="noreferrer"><strong>Repository &rarr;</strong></a> &middot;
@@ -105,24 +105,70 @@ Building web apps with React, Node.js, Express, and MongoDB &mdash; B.Tech CSE, 
       </p>
     </td>
   </tr>
+</table>
+
+<sub><strong>More Builds:</strong> <a href="https://github.com/gudurujeevankumar/Django-CRUD-Portal" target="_blank" rel="noreferrer">Django CRUD Portal</a> &middot; <a href="https://github.com/gudurujeevankumar/Task-Manager" target="_blank" rel="noreferrer">Task Manager</a> &middot; <a href="https://github.com/gudurujeevankumar/Mern-Training" target="_blank" rel="noreferrer">Mern-Training</a> &middot; <a href="https://github.com/gudurujeevankumar?tab=repositories" target="_blank" rel="noreferrer">All Repositories &rarr;</a></sub>
+
+---
+
+## Experience &amp; Leadership
+
+<table width="100%">
   <tr>
     <td width="50%" align="left" valign="top">
-      <h3>Travel Date Picker</h3>
-      <p>React booking calendar built for Skyscanner virtual task.</p>
-      <p>
-        <img src="https://skillicons.dev/icons?i=react,js,css" height="24" alt="React, JavaScript, CSS" title="React, JavaScript, CSS" />
-      </p>
-      <p>
-        <a href="https://github.com/gudurujeevankumar/skyscanner-travel-date-picker" target="_blank" rel="noreferrer"><strong>Repository &rarr;</strong></a> &middot;
-        <a href="https://skyscanner-travel-date-picker.vercel.app/" target="_blank" rel="noreferrer"><strong>Live Demo &rarr;</strong></a>
-      </p>
+      <h3>Bodha Soft</h3>
+      <p><strong>MERN Intern &rarr; Team Lead</strong> &middot; <code>Jul 2025 – Mar 2026</code></p>
+      <ul>
+        <li>Progressed from MERN Intern to Team Lead</li>
+        <li>Designed 20+ UI/UX screens in Figma for a UPSC application</li>
+        <li>Contributed to frontend development and coordinated ~36 people across 6 teams</li>
+      </ul>
     </td>
     <td width="50%" align="left" valign="top">
-      <h3>More Repositories</h3>
+      <h3>Smart India Hackathon &mdash; CREC Internal</h3>
+      <p><strong>Lead Organizer</strong> &middot; <code>23 Sep 2025</code></p>
+      <ul>
+        <li>Helped organize the internal hackathon round with the core team</li>
+        <li>Coordinated ~20 participating teams</li>
+        <li>Supported event operations for a 500+ audience</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Training &amp; Learning Journey
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <h3>ThopsTech &mdash; Python Full Stack</h3>
+      <p><strong>Completed</strong> &middot; <code>Dec 2025 – Jun 2026</code></p>
+      <p>Built full-stack fundamentals across HTML, CSS, JavaScript, Python, Django, and SQL, forming the base for my Python and Django projects.</p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <h3>JSpiders &mdash; MERN Stack</h3>
+      <p><strong>Started 16 Jun 2026</strong></p>
+      <p>Continued MERN learning path covering HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB, Postman, and aptitude.</p>
+      <p><a href="https://github.com/gudurujeevankumar/Mern-Training" target="_blank" rel="noreferrer"><strong>Mern-Training Repository &rarr;</strong></a> &middot; <code>269 commits</code></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Beyond Code &mdash; YouTube &amp; Content Creation
+
+<table width="100%">
+  <tr>
+    <td width="846" align="center" valign="top">
+      <h3><img src="https://cdn.simpleicons.org/youtube/FF0000" width="22" height="22" alt="YouTube" /> &nbsp;Jeevan Kumar Guduru &nbsp;<sub><code>@JeevanKumarGuduru</code> &middot; Telugu &amp; English</sub></h3>
+      <p><strong><em>Learn with Joy. Build with Curiosity.</em></strong></p>
+      <p>Documenting my personal technology exploration and learning journey through beginner web and tool setups (HTML, VS Code, GitHub, React Native), SQL and study resources, AI coding tool reviews, project demonstrations, and student developer moments.</p>
       <p>
-        &bull; <a href="https://github.com/gudurujeevankumar/Django-CRUD-Portal" target="_blank" rel="noreferrer"><strong>Django CRUD Portal</strong></a><br />
-        &bull; <a href="https://github.com/gudurujeevankumar/Task-Manager" target="_blank" rel="noreferrer"><strong>Task Manager</strong></a><br />
-        &bull; <a href="https://github.com/gudurujeevankumar?tab=repositories" target="_blank" rel="noreferrer"><strong>All Repositories &rarr;</strong></a>
+        <a href="https://www.youtube.com/@JeevanKumarGuduru" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/YouTube_Channel-161B22?style=flat-square&logo=youtube&logoColor=FF0000" height="24" alt="YouTube Channel" /></a>
+        <a href="https://www.instagram.com/jeevankumarguduru_official/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Instagram-161B22?style=flat-square&logo=instagram&logoColor=58A6FF" height="24" alt="Instagram" /></a>
       </p>
     </td>
   </tr>
@@ -130,13 +176,9 @@ Building web apps with React, Node.js, Express, and MongoDB &mdash; B.Tech CSE, 
 
 ---
 
-## Experience, Training &amp; YouTube
+## Education
 
-- **Bodha Soft** &mdash; *MERN Intern &rarr; Team Lead* (`Jul 2025 – Mar 2026`) &middot; 20+ Figma UPSC screens, frontend, 6 teams (~36 people)
-- **SIH CREC Internal Round** &mdash; *Lead Organizer* (`23 Sep 2025`) &middot; ~20 teams &middot; 500+ audience
-- **Internships:** **Codtech** ([Repo](https://github.com/gudurujeevankumar/Real-Time-Collaborative-Document-Editor)) &middot; **NDV TechSys** ([Repo](https://github.com/gudurujeevankumar/Ndv-Tech-Sys-Tasks)) &middot; **Cognifyz** ([FE](https://github.com/gudurujeevankumar/Cognify-Front-End-Development-Internship-Tasks) &middot; [ML](https://github.com/gudurujeevankumar/Machine-Learning-Internship-at-Cognifyz-Technologies)) &middot; **Skyscanner Virtual** ([Repo](https://github.com/gudurujeevankumar/skyscanner-travel-date-picker))
-- **Training:** Python Full Stack @ **ThopsTech** (`Dec 2025 – Jun 2026`) &middot; MERN Stack @ **JSpiders** (`Jun 2026 – Present`)
-- <img src="https://cdn.simpleicons.org/youtube/C2785C" width="16" height="16" alt="YouTube" /> **YouTube:** [Jeevan Kumar Guduru](https://www.youtube.com/@JeevanKumarGuduru) &mdash; *Learn with Joy. Build with Curiosity.* (Telugu/English dev setups, SQL/study resources, AI tool reviews &amp; demos)
+- **B.Tech &mdash; Computer Science &amp; Engineering** &middot; CREC (Autonomous), Tirupati (`2022–2026` &middot; Completed &middot; `CGPA: 8.53/10`)
 
 ---
 
@@ -144,23 +186,23 @@ Building web apps with React, Node.js, Express, and MongoDB &mdash; B.Tech CSE, 
 
 <div align="center">
   <a href="https://github.com/gudurujeevankumar" target="_blank" rel="noreferrer">
-    <img src="https://github-readme-stats.vercel.app/api?username=gudurujeevankumar&show_icons=true&hide_border=true&bg_color=181615&title_color=EAE4DC&icon_color=C2785C&text_color=CFC8BE" height="118" alt="Guduru Jeevan Kumar GitHub Statistics" />
+    <img src="https://github-readme-stats.vercel.app/api?username=gudurujeevankumar&show_icons=true&hide_border=true&bg_color=161B22&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" height="118" alt="Guduru Jeevan Kumar GitHub Statistics" />
   </a>
   <a href="https://github.com/gudurujeevankumar" target="_blank" rel="noreferrer">
-    <img src="https://streak-stats.demolab.com/?user=gudurujeevankumar&disable_animations=true&hide_border=true&background=181615&stroke=2D2825&ring=C2785C&fire=C2785C&currStreakNum=EAE4DC&currStreakLabel=C2785C&sideNums=EAE4DC&sideLabels=CFC8BE&dates=9E958D" height="118" alt="Guduru Jeevan Kumar Contribution Streak" />
+    <img src="https://streak-stats.demolab.com/?user=gudurujeevankumar&disable_animations=true&hide_border=true&background=161B22&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&currStreakLabel=58A6FF&sideNums=E6EDF3&sideLabels=C9D1D9&dates=8B949E" height="118" alt="Guduru Jeevan Kumar Contribution Streak" />
   </a>
   <a href="https://github.com/gudurujeevankumar" target="_blank" rel="noreferrer">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gudurujeevankumar&layout=compact&card_width=320&hide_border=true&bg_color=181615&title_color=EAE4DC&text_color=CFC8BE" height="118" alt="Guduru Jeevan Kumar Most Used Languages" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gudurujeevankumar&layout=compact&card_width=320&hide_border=true&bg_color=161B22&title_color=58A6FF&text_color=C9D1D9" height="118" alt="Guduru Jeevan Kumar Most Used Languages" />
   </a>
 </div>
 
 ---
 
 <p align="center">
-  <a href="https://gudurujeevankumarportfolio.netlify.app/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Portfolio-2B2523?style=flat-square&logo=netlify&logoColor=C2785C" height="24" alt="Portfolio" /></a>
-  <a href="https://github.com/gudurujeevankumar" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/GitHub-2B2523?style=flat-square&logo=github&logoColor=EAE4DC" height="24" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/gudurujeevankumar/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-C2785C?style=flat-square&logo=linkedin&logoColor=EAE4DC" height="24" alt="LinkedIn" /></a>
-  <a href="https://www.youtube.com/@JeevanKumarGuduru" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/YouTube-2B2523?style=flat-square&logo=youtube&logoColor=C2785C" height="24" alt="YouTube" /></a>
-  <a href="https://www.instagram.com/jeevankumarguduru_official/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Instagram-2B2523?style=flat-square&logo=instagram&logoColor=C2785C" height="24" alt="Instagram" /></a>
-  <a href="mailto:jeevankumarguduru3@gmail.com"><img src="https://img.shields.io/badge/Email-2B2523?style=flat-square&logo=gmail&logoColor=C2785C" height="24" alt="Email" /></a>
+  <a href="https://gudurujeevankumarportfolio.netlify.app/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Portfolio-161B22?style=flat-square&logo=netlify&logoColor=58A6FF" height="24" alt="Portfolio" /></a>
+  <a href="https://github.com/gudurujeevankumar" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=E6EDF3" height="24" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/gudurujeevankumar/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-1F6FEB?style=flat-square&logo=linkedin&logoColor=FFFFFF" height="24" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/@JeevanKumarGuduru" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/YouTube-161B22?style=flat-square&logo=youtube&logoColor=FF0000" height="24" alt="YouTube" /></a>
+  <a href="https://www.instagram.com/jeevankumarguduru_official/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Instagram-161B22?style=flat-square&logo=instagram&logoColor=58A6FF" height="24" alt="Instagram" /></a>
+  <a href="mailto:jeevankumarguduru3@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=58A6FF" height="24" alt="Email" /></a>
 </p>
